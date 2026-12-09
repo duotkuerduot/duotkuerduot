@@ -9,10 +9,6 @@ Building systems across data analytics, data science, machine learning, and AI�
 
 ---
 
-## Tech Stack
-`Python` · `SQL` · `Google Apps Script`
----
-
 ## Featured Projects
 
 - **[QDoctor-AI](https://github.com/duotkuerduot/QDoctor-2.0)** — *AI in Healthcare* — Evidence-based clinical and mental health decision-support assistant grounded in clinical guidelines using hybrid search (dense embeddings + BM25), semantic caching, and inline citations.

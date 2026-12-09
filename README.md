@@ -11,9 +11,9 @@ Building systems across data analytics, data science, machine learning, and AI�
 
 ## Featured Projects
 
-- - **[QDoctor-AI](https://github.com/duotkuerduot/QDoctor-2.0)** — *AI in Healthcare* — Evidence-based clinical and mental health decision-support assistant grounded in clinical guidelines using hybrid search (dense embeddings + BM25), semantic caching, and inline citations.
-- - **[Personal-Finance-Agents](https://github.com/duotkuerduot/Financial-ai)** — *AI Agents in Finance* — multi-agent financial reasoning assistant tailored to Kenyan financial reality.
-- -  **[Kenya-EMR-Analysis-SQL](https://github.com/duotkuerduot/Kenya-EMR-Analysis-SQL)** — *Data Analytics* — An end-to-end data analysis project covering the national register of digital health systems at 4,013 Kenyan health facilities in all 47 counties.
+-  **[QDoctor-AI](https://github.com/duotkuerduot/QDoctor-2.0)** — *AI in Healthcare* — Evidence-based clinical and mental health decision-support assistant grounded in clinical guidelines using hybrid search (dense embeddings + BM25), semantic caching, and inline citations.
+-  **[Personal-Finance-Agents](https://github.com/duotkuerduot/Financial-ai)** — *AI Agents in Finance* — multi-agent financial reasoning assistant tailored to Kenyan financial reality.
+-  **[Kenya-EMR-Analysis-SQL](https://github.com/duotkuerduot/Kenya-EMR-Analysis-SQL)** — *Data Analytics* — An end-to-end data analysis project covering the national register of digital health systems at 4,013 Kenyan health facilities in all 47 counties.
 
 ---
 

@@ -10,8 +10,6 @@ Building systems across data analytics, data science, machine learning, and AI�
 ---
 
 ## Tech Stack
-
-### Languages & Data
 `Python` · `SQL` · `Google Apps Script`
 ---
 

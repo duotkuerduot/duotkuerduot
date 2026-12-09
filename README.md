@@ -13,13 +13,6 @@ Building systems across data analytics, data science, machine learning, and AI鈥
 
 ### Languages & Data
 `Python` 路 `SQL` 路 `Google Apps Script`
-
-### AI, ML & Backend
-`FastAPI` 路 `LangGraph` 路 `Next.js` 路 `Supabase`
-
-### BI & Data Collection
-`Power BI` 路 `Looker` 路 `Microsoft Excel` 路 `Tableau`
-
 ---
 
 ## Featured Projects
